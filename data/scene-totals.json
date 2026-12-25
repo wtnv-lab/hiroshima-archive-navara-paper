@@ -1,0 +1,34 @@
+{
+  "I": {
+    "initial": 0,
+    "both": 83,
+    "rain": 6,
+    "neither": 46
+  },
+  "IItoIII": {
+    "initial": {
+      "initial": 63,
+      "both": 11,
+      "rain": 0,
+      "neither": 0
+    },
+    "both": {
+      "initial": 0,
+      "both": 6,
+      "rain": 0,
+      "neither": 0
+    },
+    "rain": {
+      "initial": 0,
+      "both": 0,
+      "rain": 0,
+      "neither": 0
+    },
+    "neither": {
+      "initial": 10,
+      "both": 0,
+      "rain": 7,
+      "neither": 38
+    }
+  }
+}

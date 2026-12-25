@@ -1,0 +1,11 @@
+{
+  "name": "hiroshima-archive-navara-paper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "「ヒロシマ・アーカイブ」on Navara の論文補足資料",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "report": "node tools/scene-counts.mjs && node tools/render-check.mjs && node tools/fragment-projection.mjs"
+  }
+}
