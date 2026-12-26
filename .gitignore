@@ -3,3 +3,5 @@ node_modules/
 /dust.svg
 /private/
 /input/
+
+__pycache__/
