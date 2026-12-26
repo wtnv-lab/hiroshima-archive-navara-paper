@@ -1,6 +1,6 @@
 {
   "name": "hiroshima-archive-navara-paper",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "「ヒロシマ・アーカイブ」on Navara の論文補足資料",
   "engines": { "node": ">=22" },

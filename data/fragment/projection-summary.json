@@ -1,0 +1,96 @@
+{
+  "revision": "78d758ae7e31d7890d776c07ae92d73c19574c0c",
+  "node": "v24.22.2",
+  "three": "184",
+  "files": 11,
+  "texts": 135,
+  "selected": 90,
+  "light": 80,
+  "cloud": 10,
+  "width": 1600,
+  "heightPx": 1080,
+  "fovDeg": 50,
+  "ground": 37,
+  "band": 700,
+  "extent": 1400,
+  "pc": {
+    "dust": 1.2,
+    "debris": 1.05,
+    "smoke": 1
+  },
+  "particles": 31566,
+  "burnable": 16356,
+  "core": 15510,
+  "shortestStart": 0.8928419320387029,
+  "latestStart": 3.2705009945435437,
+  "perFragmentBurnSeconds": 20,
+  "lastGlowUpperBound": 23.270500994543543,
+  "summary": [
+    {
+      "seconds": 4,
+      "eligible_centers": 15510,
+      "views_in_frame": 90,
+      "views_outside_band": 65,
+      "views_only_in_band": 25,
+      "min_centers": 12388,
+      "max_centers": 15510,
+      "views_passing_size_check": 90,
+      "views_outside_passing_size_check": 65
+    },
+    {
+      "seconds": 5,
+      "eligible_centers": 15510,
+      "views_in_frame": 90,
+      "views_outside_band": 66,
+      "views_only_in_band": 24,
+      "min_centers": 12359,
+      "max_centers": 15510,
+      "views_passing_size_check": 90,
+      "views_outside_passing_size_check": 66
+    },
+    {
+      "seconds": 10,
+      "eligible_centers": 15510,
+      "views_in_frame": 90,
+      "views_outside_band": 66,
+      "views_only_in_band": 24,
+      "min_centers": 13044,
+      "max_centers": 15510,
+      "views_passing_size_check": 90,
+      "views_outside_passing_size_check": 66
+    },
+    {
+      "seconds": 15,
+      "eligible_centers": 15510,
+      "views_in_frame": 90,
+      "views_outside_band": 66,
+      "views_only_in_band": 24,
+      "min_centers": 13168,
+      "max_centers": 15510,
+      "views_passing_size_check": 90,
+      "views_outside_passing_size_check": 66
+    },
+    {
+      "seconds": 20,
+      "eligible_centers": 15510,
+      "views_in_frame": 90,
+      "views_outside_band": 66,
+      "views_only_in_band": 24,
+      "min_centers": 11588,
+      "max_centers": 15510,
+      "views_passing_size_check": 90,
+      "views_outside_passing_size_check": 66
+    },
+    {
+      "seconds": 25,
+      "eligible_centers": 0,
+      "views_in_frame": 0,
+      "views_outside_band": 0,
+      "views_only_in_band": 0,
+      "min_centers": 0,
+      "max_centers": 0,
+      "views_passing_size_check": 0,
+      "views_outside_passing_size_check": 0
+    }
+  ]
+}

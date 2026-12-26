@@ -1,0 +1,331 @@
+{
+  "node": "v24.22.2",
+  "amounts": {
+    "dust": 1.2,
+    "debris": 0.8,
+    "smoke": 1
+  },
+  "versions": [
+    "2d98981",
+    "62ff8e5"
+  ],
+  "total": 25729,
+  "fields": 26,
+  "fragments": 12609,
+  "heatedSubset": 11060,
+  "attributes": [
+    "position",
+    "uv",
+    "aSite",
+    "aWind",
+    "aLift",
+    "aShape",
+    "aDirection",
+    "aHeat",
+    "aInflow",
+    "aGround"
+  ],
+  "positionsCompared": 301173,
+  "rows": [
+    {
+      "t": 1,
+      "all": 1025,
+      "heatedSubset": 996
+    },
+    {
+      "t": 2,
+      "all": 10300,
+      "heatedSubset": 9447
+    },
+    {
+      "t": 3,
+      "all": 11408,
+      "heatedSubset": 10270
+    },
+    {
+      "t": 4,
+      "all": 12177,
+      "heatedSubset": 10869
+    },
+    {
+      "t": 5,
+      "all": 12111,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 6,
+      "all": 11791,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 7,
+      "all": 11443,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 8,
+      "all": 11236,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 9,
+      "all": 11121,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 10,
+      "all": 11080,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 11,
+      "all": 11068,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 12,
+      "all": 11065,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 13,
+      "all": 11062,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 14,
+      "all": 11061,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 15,
+      "all": 11061,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 16,
+      "all": 11060,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 17,
+      "all": 11060,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 18,
+      "all": 11060,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 19,
+      "all": 11060,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 20,
+      "all": 11060,
+      "heatedSubset": 11060
+    },
+    {
+      "t": 21,
+      "all": 10668,
+      "heatedSubset": 10668
+    },
+    {
+      "t": 22,
+      "all": 6962,
+      "heatedSubset": 6962
+    },
+    {
+      "t": 23,
+      "all": 6151,
+      "heatedSubset": 6151
+    },
+    {
+      "t": 24,
+      "all": 5552,
+      "heatedSubset": 5552
+    },
+    {
+      "t": 25,
+      "all": 5361,
+      "heatedSubset": 5361
+    },
+    {
+      "t": 26,
+      "all": 5361,
+      "heatedSubset": 5361
+    },
+    {
+      "t": 27,
+      "all": 5361,
+      "heatedSubset": 5361
+    },
+    {
+      "t": 28,
+      "all": 5361,
+      "heatedSubset": 5361
+    },
+    {
+      "t": 29,
+      "all": 5361,
+      "heatedSubset": 5361
+    },
+    {
+      "t": 30,
+      "all": 5361,
+      "heatedSubset": 5361
+    },
+    {
+      "t": 31,
+      "all": 5359,
+      "heatedSubset": 5359
+    },
+    {
+      "t": 32,
+      "all": 4825,
+      "heatedSubset": 4825
+    },
+    {
+      "t": 33,
+      "all": 4179,
+      "heatedSubset": 4179
+    },
+    {
+      "t": 34,
+      "all": 3551,
+      "heatedSubset": 3551
+    },
+    {
+      "t": 35,
+      "all": 2858,
+      "heatedSubset": 2858
+    },
+    {
+      "t": 36,
+      "all": 2186,
+      "heatedSubset": 2186
+    },
+    {
+      "t": 37,
+      "all": 1459,
+      "heatedSubset": 1459
+    },
+    {
+      "t": 38,
+      "all": 804,
+      "heatedSubset": 804
+    },
+    {
+      "t": 39,
+      "all": 144,
+      "heatedSubset": 144
+    },
+    {
+      "t": 40,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 41,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 42,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 43,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 44,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 45,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 46,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 47,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 48,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 49,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 50,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 51,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 52,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 53,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 54,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 55,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 56,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 57,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 58,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 59,
+      "all": 0,
+      "heatedSubset": 0
+    },
+    {
+      "t": 60,
+      "all": 0,
+      "heatedSubset": 0
+    }
+  ]
+}
