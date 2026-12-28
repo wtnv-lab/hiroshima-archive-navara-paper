@@ -1,0 +1,28 @@
+{
+  "revision": "78d758a",
+  "settings": {
+    "widthPx": 1600,
+    "heightPx": 1080,
+    "verticalFovDegrees": 50,
+    "elapsedSeconds": 10,
+    "groundHeightM": 37,
+    "sourceRadiusM": 1400,
+    "bandWidthPx": 700
+  },
+  "selection": {
+    "light": 80,
+    "cloud": 10,
+    "other": 45
+  },
+  "frame": {
+    "zero": 0,
+    "oneTo14999": 27,
+    "atLeast15000": 63
+  },
+  "sides": {
+    "zero": 24,
+    "oneTo999": 17,
+    "from1000To1999": 19,
+    "atLeast2000": 30
+  }
+}

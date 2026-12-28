@@ -1,0 +1,4 @@
+interface:
+  display_name: "証言に添える光景の点検"
+  short_description: "史資料と証言に照らし、実装の比較と採否を見直す条件を記録する"
+  default_prompt: "$review-archive-scenes を使い、添えた光景がどの証言に及ぶかを調べ、根拠のある部分、制作者の補足、採否を見直す条件をまとめてください。"

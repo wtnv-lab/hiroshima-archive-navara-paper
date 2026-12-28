@@ -1,0 +1,7 @@
+seconds,eligible_centers,views_in_frame,views_outside_band,views_only_in_band,min_centers,max_centers,views_passing_size_check,views_outside_passing_size_check
+4,15510,90,65,25,12388,15510,90,65
+5,15510,90,66,24,12359,15510,90,66
+10,15510,90,66,24,13044,15510,90,66
+15,15510,90,66,24,13168,15510,90,66
+20,15510,90,66,24,11588,15510,90,66
+25,0,0,0,0,0,0,0,0

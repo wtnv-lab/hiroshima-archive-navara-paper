@@ -1,0 +1,14 @@
+{
+  "before": {
+    "withoutRain": 30,
+    "both": 0,
+    "rain": 0,
+    "allBoth": 6
+  },
+  "after": {
+    "withoutRain": 12,
+    "both": 11,
+    "rain": 7,
+    "allBoth": 17
+  }
+}
